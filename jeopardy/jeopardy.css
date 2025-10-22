@@ -1,0 +1,62 @@
+/* some colors you may find useful:
+  #115ff4
+  #060ce9
+  #28a200
+  #8d2ab5
+  #74119c
+*/
+
+body {
+  font-family: 'Copse', sans-serif;
+  text-align: center;
+}
+
+#jeopardy {
+  margin: 0 auto;
+  border-collapse: collapse;
+}
+
+#jeopardy th,
+#jeopardy td {
+  border: 1px solid #115ff4;
+  padding: 10px;
+  width: 150px;
+  height: 50px;
+  text-align: center;
+  vertical-align: middle;
+}
+
+#jeopardy th {
+  background-color: #115ff4;
+  color: white;
+}
+
+#jeopardy td {
+  background-color: #060ce9;
+  color: white;
+  cursor: pointer;
+}
+
+#jeopardy td:hover {
+  background-color: #28a200;
+}
+
+#spinner {
+  font-size: 24px;
+  color: #8d2ab5;
+}
+
+button {
+  margin-bottom: 20px;
+  padding: 10px 20px;
+  font-size: 16px;
+  cursor: pointer;
+  background-color: #74119c;
+  color: white;
+  border: none;
+  border-radius: 5px;
+}
+
+button:hover {
+  background-color: #8d2ab5;
+}
